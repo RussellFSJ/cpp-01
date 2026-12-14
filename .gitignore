@@ -1,0 +1,23 @@
+// files
+*.pdf
+*.txt
+
+// executables
+*.out
+
+// object/depenency files
+build
+*.o
+*.d
+
+// libraries
+*.a
+*.so
+
+// vs code settings
+.vscode
+
+// 42-tutor
+.agents
+.tutor
+AGENTS.md
