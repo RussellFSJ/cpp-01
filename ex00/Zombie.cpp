@@ -5,12 +5,12 @@ Zombie::Zombie(const std::string& name) : name(name)
 {
 }
 
-void Zombie::announce(void)
+void Zombie::announce()
 {
 	std::cout << name + ": BraiiiiiiinnnzzzZ..." << std::endl;
 };
 
-Zombie::~Zombie(void)
+Zombie::~Zombie()
 {
 	std::cout << name + " is destroyed." << std::endl;
 };
