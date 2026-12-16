@@ -6,7 +6,7 @@ int main(void)
 	heap_zombie->announce();
 
 	randomChump("StackZombie");
-	
+
 	delete heap_zombie;
 
 	return 0;

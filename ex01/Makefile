@@ -3,7 +3,7 @@ NAME = zombie_horde
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
-SRC_FILES = main.cpp Zombie.cpp newZombie.cpp randomChump.cpp
+SRC_FILES = main.cpp Zombie.cpp zombieHorde.cpp
 OBJ_FILES = $(SRC_FILES:.cpp=.o)
 DEP_FILES = $(OBJ_FILES:.o=.d)
 

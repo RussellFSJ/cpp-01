@@ -7,7 +7,7 @@ class Zombie
 {
 public:
 	Zombie(const std::string& name);
-	void announce();
+	void announce(void);
 	~Zombie();
 
 private:
@@ -15,6 +15,6 @@ private:
 };
 
 Zombie* newZombie(std::string name);
-void 	randomChump(std::string name);
+void randomChump(std::string name);
 
 #endif

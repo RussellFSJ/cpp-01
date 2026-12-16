@@ -6,13 +6,15 @@
 class Zombie
 {
 public:
-	Zombie(const std::string& name);
 	Zombie();
-	void announce();
+	void announce(void);
+	void set_name(const std::string& name);
 	~Zombie();
 
 private:
 	std::string name;
 };
+
+Zombie* zombieHorde(int N, std::string name);
 
 #endif
