@@ -11,7 +11,7 @@ void HumanB::attack() const
 {
 	if (!weapon)
 	{
-		std::cout << name << " is unarmed" << std::endl;
+		std::cout << name << " is unarmed." << std::endl;
 		return ;
 	}
 	std::cout << name << " attacks with their "

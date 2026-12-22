@@ -6,7 +6,7 @@ int main(int argc, char** argv)
 {
 	if (argc != 2)
 	{
-		std::cerr << "Usage: ./zombie_horde <int size>" << std::endl;
+		std::cout << "Usage: ./zombie_horde <positive_integer>" << std::endl;
 		return 1;
 	}
 
@@ -15,7 +15,8 @@ int main(int argc, char** argv)
 
 	if (!(stream >> horde_size) || !stream.eof())
 	{
-		std::cerr << "Invalid size." << std::endl;
+		std::cout << "Error: Invalid size \"" << horde_size
+			<< "\". Expected a positive integer." << std::endl;
 		return 1;
 	}
 
@@ -23,7 +24,7 @@ int main(int argc, char** argv)
 
 	if (!zombie_horde)
 	{
-		std::cerr << "Failed to create zombie horde." << std::endl;
+		std::cout << "Error: Horde size must be greate than zero." << std::endl;
 		return 1;
 	}
 

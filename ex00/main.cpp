@@ -1,6 +1,6 @@
 #include "Zombie.hpp"
 
-int main(void)
+int main()
 {
 	Zombie* heap_zombie = newZombie("HeapZombie");
 	heap_zombie->announce();
