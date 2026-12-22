@@ -2,6 +2,7 @@ NAME = zombie
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
+DEPFLAGS = -MMD -MP
 
 SRC_FILES = main.cpp Zombie.cpp newZombie.cpp randomChump.cpp
 OBJ_FILES = $(SRC_FILES:.cpp=.o)
@@ -13,7 +14,7 @@ $(NAME): $(OBJ_FILES)
 	$(CXX) $(CXXFLAGS) $(OBJ_FILES) -o $(NAME)
 
 %.o: %.cpp
-	$(CXX) $(CXXFLAGS) -MMD -MP -c $< -o $@
+	$(CXX) $(CXXFLAGS) $(DEPFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJ_FILES) $(DEP_FILES)
