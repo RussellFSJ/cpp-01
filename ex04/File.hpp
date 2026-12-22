@@ -7,7 +7,7 @@ class File
 {
 public:
 	File(const std::string& filename);
-	bool	replace(const std::string& s1, const std::string& s2) const;
+	int	replace(const std::string& s1, const std::string& s2) const;
 private:
 	std::string filename;
 
