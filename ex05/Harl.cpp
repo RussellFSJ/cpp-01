@@ -14,6 +14,12 @@ void Harl::complain(std::string level)
 			break;
 		i++;
 	}
+
+	if (i == 4)
+	{
+		std::cout << "UNKNOWN LEVEL!" << std::endl;
+		return ;
+	}
 	return (this->*logs[i])();
 }
 
