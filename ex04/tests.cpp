@@ -56,7 +56,7 @@ int main(int argc, char** argv)
 	std::cout << "Test: Adjacent Matches" << std::endl;
 	if (!testFileReplace(filename, content, s1, s2, new_content))
 		return 1;
-	
+
 	filename = directory + "/overlapping_matches.txt";
 	content = "aaaa";
 	s1 = "aa";
@@ -67,7 +67,7 @@ int main(int argc, char** argv)
 	if (!testFileReplace(filename, content, s1, s2, new_content))
 		return 1;
 
-	std::cout << "All tests passed! Refer to the files in ./" 
+	std::cout << "All tests passed! Refer to the files in ./"
 		<< argv[1] << "." << std::endl;
 	return 0;
 }
@@ -103,7 +103,7 @@ bool testFileReplace(const std::string& filename, const std::string& content,
 
 	if (!createTestFile(filename, content))
 		return false;
-	
+
 	File file = File(filename);
 	int file_replace = file.replace(s1, s2);
 	assert(file_replace == 0);

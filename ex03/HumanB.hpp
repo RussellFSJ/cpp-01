@@ -8,12 +8,12 @@ class HumanB
 {
 public:
 	HumanB(const std::string& name);
-	void 		attack() const;
+	void		attack() const;
 	void		setWeapon(Weapon& weapon);
 
 private:
 	std::string name;
-	Weapon* 	weapon;
+	Weapon*	weapon;
 };
 
 #endif

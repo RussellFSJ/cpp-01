@@ -8,9 +8,9 @@ class File
 public:
 	File(const std::string& filename);
 	int	replace(const std::string& s1, const std::string& s2) const;
+
 private:
 	std::string filename;
-
 };
 
 #endif

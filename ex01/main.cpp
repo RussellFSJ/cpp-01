@@ -11,11 +11,11 @@ int main(int argc, char** argv)
 	}
 
 	std::istringstream stream(argv[1]);
-	int horde_size;
+	int horde_size = 0;
 
 	if (!(stream >> horde_size) || !stream.eof())
 	{
-		std::cout << "Error: Invalid size \"" << horde_size
+		std::cout << "Error: Invalid size \"" << argv[1]
 			<< "\". Expected a positive integer." << std::endl;
 		return 1;
 	}
@@ -24,7 +24,7 @@ int main(int argc, char** argv)
 
 	if (!zombie_horde)
 	{
-		std::cout << "Error: Horde size must be greate than zero." << std::endl;
+		std::cout << "Error: Horde size must be greater than zero." << std::endl;
 		return 1;
 	}
 

@@ -2,7 +2,7 @@
 
 int main()
 {
-	Harl harl = Harl();
+	Harl harl;
 
 	harl.complain("DEBUG");
 	harl.complain("INFO");
