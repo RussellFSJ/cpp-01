@@ -1,6 +1,7 @@
 #include "File.hpp"
 #include <fstream>
 #include <iostream>
+#include <sstream>
 
 File::File(const std::string& filename) : filename(filename)
 {
@@ -23,19 +24,18 @@ int File::replace(const std::string& s1, const std::string& s2) const
 		return 1;
 	}
 
-	std::string content;
-	char c;
+	std::stringstream buffer;
+	if (file.peek() != std::ifstream::traits_type::eof())
+		buffer << file.rdbuf();
 
-	while (file.get(c))
-		content += c;
-
-	if (file.bad())
+	if (file.bad() || buffer.fail())
 	{
 		std::cout << "Error: Cannot read input file \""
 			<< filename << "\"." << std::endl;
 		return 1;
 	}
 
+	std::string content = buffer.str();
 	std::string new_filename = filename + ".replace";
 	std::ofstream new_file(new_filename.c_str());
 
